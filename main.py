@@ -10,6 +10,8 @@ from commands.customUpdate import custom_update_command
 from commands.getChatId import getId_command
 from handlers.error_handler import error_handler
 
+import utils.transport
+import utils.session
 # Logging setup
 logging.basicConfig(
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s",
